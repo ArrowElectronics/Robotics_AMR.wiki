@@ -1,4 +1,5 @@
 # INTRODUCTION
+
 This user guide is meant for robotics developers, who want to perform autonomous mobile robot navigation on their ROS2 enabled robots using the ROS2 packages, the ADTF3175 Time of Flight sensor, the ADIS16470 inertial measurement unit, and the Nvidia Jetson AGX Orin development kit. It contains information on hardware and software requirements, setup instructions for individual components, instructions for connecting sensors to the AGX Orin kit, and two tutorials on robot navigation—one using RTAB-Map and the other utilizing sensor fusion.
  
 Brief details about the system block diagram, which shows how the various parts are interconnected, are provided in Section 2.2.
