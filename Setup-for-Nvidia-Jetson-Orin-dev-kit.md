@@ -13,5 +13,26 @@ This section describes steps to bring up AGX Orin kit, how to install ROS2 and i
 
  5.You will see your board on your screen as seen in the image below.  
         
-![image](https://user-images.githubusercontent.com/117731413/229496286-1b376877-ce1f-40c9-b1d1-337f18ceefca.png)
+        ![image](https://user-images.githubusercontent.com/117731413/229496286-1b376877-ce1f-40c9-b1d1-337f18ceefca.png)
+
+ 6.Select your device and jetpack version you want to flash on your board. 
+
+ 7.Select “Developer Tools” and “Developer Tools for Deep Learning” options.
+
+        ![image](https://user-images.githubusercontent.com/117731413/229497520-ad18a1ba-9a68-449b-ae7c-4f4bcce91718.png)
+
+ 8.For steps 4 and 5 you can also refer to this article. Install Jetson Software with SDK Manager :: NVIDIA SDK Manager Documentation
+  
+ 9.Once everything is downloaded, in step 3 you will see this kind of image (shown below). For 1., select “manual setup” and for 7., select “runtime” 
+    instead of “Pre-Config”. Click Flash. (Do not select Preconfig.)
+
+   
+        ![image](https://user-images.githubusercontent.com/117731413/229497848-e3553650-4c31-49d3-8cf4-6346ef07c89d.png)
+
+ 10.This will flash the OS on the board.  (Do not disconnect the cable from the 3rd step.)
+
+ 11.Reboot your board and complete the OS configuration. Get the IP address. 
+
+ 12.Then you will see the window as shown below. Select “USB” as connection. 
+
 
