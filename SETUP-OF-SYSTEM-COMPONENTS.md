@@ -72,8 +72,8 @@ ROS2 galactic installation:[ ClickHere](https://docs.ros.org/en/galactic/Install
 ### Follow these steps to check ROS2 is installed or not
    Open a terminal and execute
 
-	source /opt/ros/galactic/setup.bash
-	ros2 run demo_nodes_cpp talker
+        source /opt/ros/galactic/setup.bash
+        ros2 run demo_nodes_cpp talker
 
    Open another terminal
 
