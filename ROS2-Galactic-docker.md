@@ -6,8 +6,7 @@ There are two ways this ROS2 docker can be used: One way is to directly download
 
 ## 1. Download and use pre-built image. Note that this is ready to use docker.
 
-* Download the given prebuilt docker .tar (zip) file from link: [ros2-galactic-focal-release.tar](https://arrowelectronics.sharepoint.com/:u:/r/sites/Robotics/Shared%20Documents/General/ADI_phase_I/Shared%20with%20ADI/galactic/ros2-galactic-focal-release.tar?csf=1&web=1&e=fZUaRA)?csf=1&web=1&e=fZUaRA
-
+* Download the given prebuilt docker .tar (zip) file from link: [ros2-galactic-focal-release.tar](https://arrowelectronics.sharepoint.com/:u:/r/sites/Robotics/Shared%20Documents/General/ADI_phase_I/Shared%20with%20ADI/galactic/ros2-galactic-focal-release.tar?csf=1&web=1&e=fZUaRA)
 
 ```
 	docker load --input ~/ros2-galactic-focal-release.tar
