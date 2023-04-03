@@ -42,7 +42,7 @@ There are various software stacks used for the complete use cases. Here is the l
 * [ROS2 Galactic docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_new#_Steps_to_work_1)
 * [Ros1_bridge](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_new#_Resources) 
 
-2.4	Hardware requirements
+## Hardware requirements
 These are the hardware specifications needed to perform AMR navigation.
 
 
