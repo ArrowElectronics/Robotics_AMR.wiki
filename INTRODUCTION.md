@@ -39,7 +39,7 @@ There are various software stacks used for the complete use cases. Here is the l
 * [RTABMap ROS Humble](https://github.com/introlab/rtabmap_ros/tree/humble-devel)
 * [Robot_localization Humble](https://index.ros.org/p/robot_localization/)
 * [ROS2 Humble docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_new#_ros2_humble_docker_setup)
-* [ROS2 Galactic docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_new#_Steps_to_work_1)
+* [ROS2 Galactic docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_new#ROS2-Galactic-docker)
 * [Ros1_bridge](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_new#_Resources) 
 
 ## Hardware requirements
