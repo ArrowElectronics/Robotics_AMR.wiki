@@ -1,4 +1,3 @@
-# Setup for Nvidia Jetson Orin dev kit 
 This section describes steps to bring up AGX Orin kit, how to install ROS2 and its dependencies. 
 ## Flashing of Jetpack v5.0.2
  1.To get jetpack 5.0.2, install Nvidia SDK (Software Development Kit) manager in Ubuntu 20.04. You can’t install jetpack 5.0.2 with Ubuntu 18.04 or 
