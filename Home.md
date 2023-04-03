@@ -5,6 +5,6 @@
 # User Guide
 
 
-**ADI ToF and IMU integration for VSLAM, Navigation and Sensor fusion with Nvidia AGX Orin******
+**ADI ToF and IMU integration for VSLAM, Navigation and Sensor fusion with Nvidia AGX Orin**
 
 ![image](https://user-images.githubusercontent.com/117731413/229472154-76bd1fa2-e593-405e-86ef-31deae1db364.png)
