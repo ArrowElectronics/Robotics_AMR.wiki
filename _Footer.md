@@ -1,1 +1,4 @@
+This wiki and the Guard [README](https://github.com/ArrowElectronics/Robotics_AMR#readme) document contains a
+lot of information, please take your time and read these instructions carefully.
+
 ### Copyright (c) 2023 eInfochips. - All rights reserved as distributed by eInfochips
