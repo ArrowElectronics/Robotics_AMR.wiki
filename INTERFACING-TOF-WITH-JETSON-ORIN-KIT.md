@@ -20,3 +20,70 @@ You will see following logs when ToF starts publishing its data on following top
 /cam1/depth_image
 /cam1/ir_image
 ```
+## Logs when ToF starts publishing data
+
+![image](https://user-images.githubusercontent.com/117731413/229544815-97911337-6b46-46f2-aaca-57f32f064570.png)
+
+
+2. To enable ToF topics in ROS2 Humble in AGX Orin, a docker container (section 3.2.3) is used. Please follow the steps given section 3.2.3 to build a docker container.
+
+3. To go inside docker container, run in a terminal
+
+```
+docker exec -it ros2-humble-jammy bash
+```
+**Note: Every time a new docker terminal is required run the above command in a separate terminal.**
+
+4. Start ros1_bridge by running following command inside docker /home/analog/.
+```
+source ros1_utils/ros1_bridge_ws/install/setup.bash 
+ros2 run ros1_bridge dynamic_bridge --bridge-all-1to2-topics
+```
+**Note-Ignore the warning – failed to create 2to1 bridge**
+
+Once it is successful running, all the ToF topics will be visible in ROS2 format. 
+It can be checked outside docker by running ros2 topic list
+If you encounter (ros2: not found):
+``` 
+source /opt/ros/galactic/setup.bash
+```
+or first download galactic in the machine by following 3.2.2.
+
+**ros2 topic list of ToF camera**
+
+![image](https://user-images.githubusercontent.com/117731413/229548377-99cef486-2c1b-498f-bc6a-847df14d27fd.png)
+
+5. The data can be visualized by running rqt in Orin terminal, 
+		rqt > plugins > Visualization > Image View
+ 
+![image](https://user-images.githubusercontent.com/117731413/229548696-c109f354-836e-4741-8fe9-eece1bb29052.png)
+
+**Visualization of Depth and IR images in RQT**
+
+6. Here, the timestamps on ROS2 topics coming from i.MX8 board will be different from AGX Orin ROS2 timestamps. To synchronize the topics run the following script inside docker (refer section 3.2.3 for docker info). First open a new docker terminal. 
+
+```
+docker exec -it ros2-humble-jammy bash
+python3 scripts/sync_node.py
+
+```
+After running above scripts three new topics will be visible in terminal after doing:
+```
+ros2 topic list
+```
+![image](https://user-images.githubusercontent.com/117731413/229549213-0979c223-b2ac-4e00-b18f-d15cae6aa2fe.png)
+
+**ros2 topic list after synchronization**
+
+Note: Data will remain the same, only timestamps will be updated. It can be checked by running:
+
+```
+ros2 topic echo <topic_name>
+```
+
+## Instructions/Challenges/Errors
+* If anyone working with the ROS2 Galactic system is necessary, follow the instructions in section 3.2.4 and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
+* If there is issue in data visualization, please check if the ToF node is running. 
+* Sometimes ros1_bridge disconnection happens, if there is any problem, please check ros1_bridge is also running.
+* If any node is not running, kindly kill it and re-run the node with the given above commands.
+* Please reconnect the TOF's USB cable if you are unable to log in via SSH. 
