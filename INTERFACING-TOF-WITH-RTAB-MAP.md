@@ -42,9 +42,13 @@ If container is not running, then refer section (3.2.3):
 
 After running the above commands two new topics _/cam1/ir_image_rect_ and _/cam1/depth_image_rect_ will be visible.
 
+***
+
 **ros2 topic list after rectification**
 
 ![image](https://user-images.githubusercontent.com/117731413/229704195-69cec24c-1ea7-4851-bd1b-580a5e0c070e.png)
+
+***
 
 4. After rectification, synchronizing topics in their timestamps is necessary. Follow the given steps to synchronize rectified topics to the timestamps 
    of AGX Orin kit. Start and new ROS2 docker container and follow the steps
@@ -53,9 +57,13 @@ After running the above commands two new topics _/cam1/ir_image_rect_ and _/cam1
           python3 scripts/rect_sync_node.py
 After running the above commands, synchronized topics will be visible.
 
+***
+
 **ros2 topic list after rectification and synchronization**
 
 ![image](https://user-images.githubusercontent.com/117731413/229705247-43218fbb-67d4-450f-a639-8dbe5f1bb9c4.png)
+
+***
 
 ## Example and Visualizations
 
