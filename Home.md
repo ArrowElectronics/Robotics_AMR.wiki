@@ -13,7 +13,7 @@ This site is meant for robotics developers, who want to perform autonomous mobil
  
 One must set up prerequisites for the AGX Orin kit, ADTF3175 module, and ADIS16470 IMU before running the entire navigation pipeline. Information on ROS2 setup and necessary dependent software packages can be found in [Software requirements](). To avoid any software dependency errors in the future, we advise carefully following this step. [Setup for ToF]() provides the standard method of flashing an image for the ADTF3175. To connect the inertial measurement unit ADIS16470 via USB on AGX Orin, an additional connection is needed. In [Setup for IMU](), the specific setup instructions for ADIS16470 are provided.
  
-One must be able to access IR and Depth data coming from ADTF3175 in AGX Orin to follow the instructions in [Interfacing Tof With Jetson Orin Kit](). To make it simple to integrate with ROS2 software stacks, this data will be presented as ROS2 topics.
+One must be able to access IR and Depth data coming from ADTF3175 in AGX Orin to follow the instructions in [Interfacing Tof With Jetson Orin Kit](INTERFACING-IMU-WITH-JETSON-ORIN-KIT). To make it simple to integrate with ROS2 software stacks, this data will be presented as ROS2 topics.
  
 Similarly, by following the instructions in [INTERFACING IMU WITH JETSON ORIN KIT](), ADIS16470 IMU data can be accessed in ROS2 topics.
  
