@@ -33,29 +33,36 @@ The whole pipeline will remain similar as shown in section 6.1. The one differen
 
          source /opt/ros/galactic/bash
          ros2 run rviz2 rviz2 -d ~/Robotics_AMR-devel/eic_bringup_utils/rviz/rtabmap.rviz
-
-
-
-![image](https://user-images.githubusercontent.com/117731413/229713259-6828ab87-6fb6-46af-9d48-89e253c5c7f3.png)
+***
 
 **Created Map using RTAB-Map and wheel odometry in humble**
 
 
+![image](https://user-images.githubusercontent.com/117731413/229713259-6828ab87-6fb6-46af-9d48-89e253c5c7f3.png)
 
-![image](https://user-images.githubusercontent.com/117731413/229713387-adb24bd4-77c5-41eb-8ed4-48e7d7cdd6ea.png)
+
+***
 
 **Created Map using RTAB-Map and wheel odometry in galactic**
 
 
+![image](https://user-images.githubusercontent.com/117731413/229713387-adb24bd4-77c5-41eb-8ed4-48e7d7cdd6ea.png)
 
-![image](https://user-images.githubusercontent.com/117731413/229713519-5dcabe66-9f74-481b-8092-27b0383d8d22.png)
+***
+
 
 **Given goal with Planned path using RTAB-Map and wheel odometry in humble**
 
 
-![image](https://user-images.githubusercontent.com/117731413/229713638-d200f17a-97f9-4d55-a63c-1c16ae0eb38a.png)
+![image](https://user-images.githubusercontent.com/117731413/229713519-5dcabe66-9f74-481b-8092-27b0383d8d22.png)
+
+
+***
 
 **Given goal with Planned path using RTAB-Map and wheel odometry in galactic**
+
+![image](https://user-images.githubusercontent.com/117731413/229713638-d200f17a-97f9-4d55-a63c-1c16ae0eb38a.png)
+
 
 Note: During this experiment, we found that RTABMAP was running more stable on galactic release compared to its humble release for both RTABMAP and 
       RTABMAP_ROS. 
