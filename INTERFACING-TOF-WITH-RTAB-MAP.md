@@ -1,10 +1,13 @@
-## Block diagram
+## Block diagram 
 
 This section provides information about how RTAB-Map works with ToF data without having AMR. Here, RTAB-Map relies on external odometry which is provided from the ICP odometry source using the point cloud.
 
-![image](https://user-images.githubusercontent.com/117731413/229701299-0bb43122-6390-4064-a3d1-b3ff372968d1.png)
-          
 **Block Diagram of Interfacing ToF with RTAB-Map**
+
+![image](https://user-images.githubusercontent.com/117731413/229701299-0bb43122-6390-4064-a3d1-b3ff372968d1.png)
+ 
+***
+         
 
 * The ToF camera node publishes three topics ir_image, depth_image and camera_info.  
 * The rectification and synchronization node rectifies ir_image and depth_image to remove distortions and then synchronizes all three input topics 
