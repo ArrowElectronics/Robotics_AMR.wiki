@@ -2,9 +2,14 @@
 
 This section provides complete tutorial guide for performing navigation using ToF and sensor fusion on AMR. Here, the examples and test cases are given with respect to EIC developed AMR (Aritra).
 
+***
+
 ![image](https://user-images.githubusercontent.com/117731413/229743990-77ea18a0-f158-46c6-a718-c881c3b9caac.png)
 
 **Pipeline to create map and estimate odometry using ToF, RTAB-Map and sensor fusion odometry**
+
+***
+
 
 The whole pipeline will remain the same as shown in section 6.1. The one difference here is that wheel odometry source is coming from AMR as /odometry/filtered topic that is coming from sensor fusion package.
 
@@ -34,13 +39,19 @@ The whole pipeline will remain the same as shown in section 6.1. The one differe
 
         ros2 topic list
 
-![image](https://user-images.githubusercontent.com/117731413/229745176-d1f23738-2d9f-48b1-a6c8-dbfb50fb9f5a.png)
+***
 
 **ros2 topic list after running sensor fusion node**
 
-![image](https://user-images.githubusercontent.com/117731413/229745281-d1a1dde1-557b-49da-b659-1d6d1efc31be.png)
+![image](https://user-images.githubusercontent.com/117731413/229745176-d1f23738-2d9f-48b1-a6c8-dbfb50fb9f5a.png)
+
+***
 
 **Content of “/odometry/filtered” topic**
+
+![image](https://user-images.githubusercontent.com/117731413/229745281-d1a1dde1-557b-49da-b659-1d6d1efc31be.png)
+
+***
 
 * Once the sensor fusion is working, start RTAB-Map launch file inside the ROS2 humble docker container.
 
@@ -56,17 +67,26 @@ The whole pipeline will remain the same as shown in section 6.1. The one differe
 
          ros2 run rviz2 rviz2 -d ~/Robotics_AMR-devel/eic_bringup_utils/rviz/rtabmap.rviz
 
-![image](https://user-images.githubusercontent.com/117731413/229745891-246c94b5-4ae3-417c-9027-b95405ab1382.png)
+***
 
 **Map created using Sensor fusion and RTABMAP Humble**
 
-![image](https://user-images.githubusercontent.com/117731413/229746061-68c64bac-2547-4da1-8a55-595551dd4c0c.png)
+![image](https://user-images.githubusercontent.com/117731413/229745891-246c94b5-4ae3-417c-9027-b95405ab1382.png)
+
+
+***
 
 **Map created using Sensor fusion and RTABMAP Galactic**
 
-![image](https://user-images.githubusercontent.com/117731413/229746158-7a6f9cd3-f3c3-4fc8-a833-b8b12668e3de.png)
+![image](https://user-images.githubusercontent.com/117731413/229746061-68c64bac-2547-4da1-8a55-595551dd4c0c.png)
+
+***
 
 **Navigation using sensor fusion and RTABMAP Galactic**
+
+![image](https://user-images.githubusercontent.com/117731413/229746158-7a6f9cd3-f3c3-4fc8-a833-b8b12668e3de.png)
+
+***
 
 Note: During this experiment, we found that RTABMAP was running more stable on galactic release compared to its humble release for both RTABMAP and RTABMAP_ROS. There were some issues regarding the loop closure from RTABMAP core library. 
 
