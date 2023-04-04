@@ -4,6 +4,9 @@
 * Use Type-C to USB connector to connect ADTF3175 with AGX Orin kit. Type-C end goes to ADTF3175, and USB goes to AGX Orin kit as shown in image.
 After connection follow the further steps given in section 4.2 to enable depth and IR data from Sensor. 
 
+![image](https://user-images.githubusercontent.com/117731413/229698307-a2860c56-3cd3-4617-8c9d-8d0b5906ba97.png)
+
+
 ## Step by Step Instructions 
 
 1. To start running ToF, login to ADTF3175 i.MX8 by running on AGX Orin terminal
