@@ -25,9 +25,15 @@ These suggestions are applicable to ROS2 Humble enabled Custom AMR.
 
 Inside the docker you can see the following folder structure. All the ros2 packages are distributed in separate workspaces. Source their setup.bash individually while working with specific ros2 package. Note that /adi-dev/ directory will be empty and locally mounted. You can add any extra packages inside ~/adi-dev/ directory.
 
+***
+
+**Folder structure inside docker**
+
 ![image](https://user-images.githubusercontent.com/117731413/229748145-06d12364-91f5-465d-b19c-255c5a2039d4.png)
 
-**Folder structure inside docker **
+
+***
+
 
 List of software/file changes:
 
