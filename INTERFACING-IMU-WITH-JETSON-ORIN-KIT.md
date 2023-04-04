@@ -9,10 +9,10 @@
 
 ## Step by Step Instructions 
 
-To enable IMU topics in ROS2 Humble in AGX Orin, a docker container (section 3.2.3) is used. Please follow the steps given section 3.2.3 to build a docker container.
+To enable IMU topics in ROS2 Humble in AGX Orin, a docker container [section 3.2.3]() is used. Please follow the steps given [section 3.2.3]() to build a docker container.
 To Start IMU follow these steps:
 
-•	Start a ROS2 humble docker container (refer section 3.2.3). 
+•	Start a ROS2 humble docker container refer [section 3.2.3](). 
           docker exec -it ros2-humble-jammy bash
 
 •	After going inside docker container
@@ -50,7 +50,8 @@ Content of the “/imu” topic.
 
 ## Instructions/Challenges/Errors
 
-* Note: If anyone working with the ROS2 Galactic system is necessary, follow the instructions in section 3.2.4 and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
+* Note: If anyone working with the ROS2 Galactic system is necessary, follow the instructions in [section 3.2.4]() and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
 
 * If you get a warning “no return statement in function returning non-void” or “control reaches end of non-void function” just ignore it.
 
+[IMU Interfacing]()
