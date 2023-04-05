@@ -1,6 +1,10 @@
- Please see here for information on [software and hardware requirements]  for AMR (https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-requirements)
+ ## Software and hardware requirements
 
-These are the high-level hardware and software changes required for Nvidia AGX Orin, ToF, and IMU. :
+Please see here for information on [software and hardware requirements](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-requirements) -  for AMR 
+
+## Setup Nvidia AGX Orin, ToF, and IMU
+
+These are the high-level hardware and software changes required for Nvidia AGX Orin, ToF, and IMU 
 
 * 	[How to setup Nvidia AGX Orin](https://github.com/ArrowElectronics/Robotics_AMR/wiki/)     
   1.  Flash the Orin board.
