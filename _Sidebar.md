@@ -4,11 +4,11 @@
 
 > [Overview System]()
 
-> [Setup of system components]()
-  1. [Setup Requirements for software and hardware components]()
-  2. [Setup for Nvidia Jetson Orin dev kit]()
-     * [Flashing of Jetpack v5.0.2]()
-     * [ROS2 Galactic setup on AGX Orin native OS]()
+# [Setup of system components]()
+## [Setup Requirements for software and hardware components]()
+## [Setup for Nvidia Jetson Orin dev kit]()
+### [Flashing of Jetpack v5.0.2]()
+### [ROS2 Galactic setup on AGX Orin native OS]()
      * [Steps to work with ROS2 Humble docker]()
      * [Steps to work with ROS2 Galactic docker]()
   3. [Setup for ToF]()
