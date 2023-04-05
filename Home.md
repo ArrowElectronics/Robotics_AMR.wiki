@@ -9,7 +9,7 @@ This site is meant for robotics developers, who want to perform autonomous mobil
 
 # Table of Contents
 
-[This Section](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Home/#Overview System) contains brief details about the system block diagram, which shows how the various parts are interconnected.
+[This Section] (https://github.com/ArrowElectronics/Robotics_AMR/wiki/Home/##Overview System) contains brief details about the system block diagram, which shows how the various parts are interconnected.
  
 One must set up prerequisites for the AGX Orin kit, ADTF3175 module, and ADIS16470 IMU before running the entire navigation pipeline. Information on ROS2 setup and necessary dependent software packages can be found in [Software requirements](https://github.com/ArrowElectronics/Robotics_AMR/wiki/). To avoid any software dependency errors in the future, we advise carefully following this step. [Setup for ToF](https://github.com/ArrowElectronics/Robotics_AMR/wiki/) provides the standard method of flashing an image for the ADTF3175. To connect the inertial measurement unit ADIS16470 via USB on AGX Orin, an additional connection is needed. In [Setup for IMU](https://github.com/ArrowElectronics/Robotics_AMR/wiki/), the specific setup instructions for ADIS16470 are provided.
  
@@ -23,7 +23,7 @@ Creating a map of its surroundings is critical for AMR to perform autonomous nav
  
 Customers who have their own custom AMR will find a special guide in [WORKING WITH NON-EIC AMR](https://github.com/ArrowElectronics/Robotics_AMR/wiki/) on how to integrate their AMR with the system mentioned in this guide. This section also discusses software changes so that this system can be customized to their needs.
 
-## Overview System
+# Overview System
 Figure 1 shows a high-level system block diagram of an AMR navigation system based on ToF. The entire software stack is designed with the Robot Operating System (ROS). In our AMR, the AGX Orin kit served as the core processor, on which all the ROS2 Humble nodes through docker ran, and the AMR's motion was controlled. As external sensors, ADTF3175 and ADIS16470 were connected to AGX Orin. The ADTF3175 is equipped with an I.MX8 embedded board that includes sensor driver and ROS node packages. It is USB-connected to the AGX Orin and publishes all topics in ROS1 format.
 
  
