@@ -2,7 +2,7 @@
 
 These are the high-level hardware and software changes required for AGX Orin, ToF, and IMU.
 
-*    Setup Nvidia AGX Orin:
+*     [How to Setup Nvidia AGX Orin]():
   1.  Flash the Orin board.
   2.  Install ROS2 Galactic on Orin native OS
   3.  Steps to work with ROS2 Humble docker
