@@ -1,8 +1,8 @@
 # [Setup Requirements for software and hardware components](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-requirements)  
 
-These are the high-level hardware and software changes required for AGX Orin, ToF, and IMU.
+These are the high-level hardware and software changes required for AGX Orin, ToF, and IMU. :
 
-*     [How to Setup Nvidia AGX Orin]():
+* 	[How to setup Nvidia AGX Orin](https://github.com/ArrowElectronics/Robotics_AMR/wiki/)     
   1.  Flash the Orin board.
   2.  Install ROS2 Galactic on Orin native OS
   3.  Steps to work with ROS2 Humble docker
@@ -15,7 +15,7 @@ These are the high-level hardware and software changes required for AGX Orin, To
   1.  Connection between IMU and USB-ISS module
   2.  Connect IMU to AGX board using USB cable
 
-# Setup for Nvidia Jetson Orin dev kit 
+# How to setup Nvidia AGX Orin 
 This section describes steps to bring up AGX Orin kit, how to install ROS2 and its dependencies. 
 ## Flashing of Jetpack v5.0.2
 
