@@ -9,14 +9,14 @@
 
 ## Interface connection
 
-* Use Type-C to USB connector to connect EVAL-ADTF3175D-NXZ Time of Flight sensor with AGX Orin kit. Type-C end goes to EVAL-ADTF3175D-NXZ Time of Flight sensor, and USB goes to AGX Orin kit as shown in image.
+* Use Type-C to USB connector to connect [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) Time of Flight sensor with AGX Orin kit. Type-C end goes to [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) Time of Flight sensor, and USB goes to AGX Orin kit as shown in image.
 After connection follow the further steps given in section 4.2 to enable depth and IR data from Sensor. 
 
 
 
 ## Step by Step Instructions 
 
-1. To start running ToF, login to EVAL-ADTF3175D-NXZ Time of Flight sensor i.MX8 by running on AGX Orin terminal
+1. To start running ToF, login to [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) Time of Flight sensor i.MX8 by running on AGX Orin terminal
 ```
 ssh analog@10.42.0.1
 password-analog
