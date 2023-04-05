@@ -1,4 +1,5 @@
-# Setup Requirements for software and hardware components  
+# [Setup Requirements for software and hardware components](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-requirements)  
+
 These are the high-level hardware and software changes required for AGX Orin, ToF, and IMU.
 
 *    For Nvidia AGX Orin:
