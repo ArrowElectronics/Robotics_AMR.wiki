@@ -2,7 +2,7 @@
 
 > [Table](https://github.com/ArrowElectronics/Robotics_AMR/wiki#table-of-contents) 
 
-> [Blogs]()
+> [Blogs](https://www.einfochips.com/gtc2023/)
 ***
 This wiki [README](https://github.com/ArrowElectronics/Robotics_AMR) document contains a
 lot of information, please take your time and read these instructions carefully.
