@@ -7,11 +7,11 @@ These are the high-level hardware and software changes required for AGX Orin, To
   2.  Install ROS2 Galactic on Orin native OS
   3.  Steps to work with ROS2 Humble docker
 
-* 	Setup with ToF
+* 	[Setup with ToF](https://github.com/ArrowElectronics/Robotics_AMR/wiki/TOF-Setup)
   1.  Flash a SD card with its image file
   2.  Boot ToF with SD card
   3.  Connect ToF to AGX board.
-* 	Setup with IMU
+* 	[Setup with IMU](https://github.com/ArrowElectronics/Robotics_AMR/wiki/IMU-Setup)
   1.  Connection between IMU and USB-ISS module
   2.  Connect IMU to AGX board using USB cable
 
