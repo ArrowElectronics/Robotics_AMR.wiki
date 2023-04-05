@@ -9,7 +9,7 @@ This site is meant for robotics developers, who want to perform autonomous mobil
 
 # Table of Contents
 
-[This Section]() contains brief details about the system block diagram, which shows how the various parts are interconnected.
+[This Section](#Overview System) contains brief details about the system block diagram, which shows how the various parts are interconnected.
  
 One must set up prerequisites for the AGX Orin kit, ADTF3175 module, and ADIS16470 IMU before running the entire navigation pipeline. Information on ROS2 setup and necessary dependent software packages can be found in [Software requirements](https://github.com/ArrowElectronics/Robotics_AMR/wiki/). To avoid any software dependency errors in the future, we advise carefully following this step. [Setup for ToF](https://github.com/ArrowElectronics/Robotics_AMR/wiki/) provides the standard method of flashing an image for the ADTF3175. To connect the inertial measurement unit ADIS16470 via USB on AGX Orin, an additional connection is needed. In [Setup for IMU](https://github.com/ArrowElectronics/Robotics_AMR/wiki/), the specific setup instructions for ADIS16470 are provided.
  
@@ -22,3 +22,15 @@ Creating a map of its surroundings is critical for AMR to perform autonomous nav
  [NAVIGATION WITH TOF TUTORIAL ON AMR](https://github.com/ArrowElectronics/Robotics_AMR/wiki/) and [SENSOR FUSION AND NAVIGATION WITH TOF TUTORIAL ON AMR](https://github.com/ArrowElectronics/Robotics_AMR/wiki/) both provide a comprehensive tutorial on autonomous navigation performed on EIC developed AMR. This AMR is controlled by AGX Orin, and external sensors ADTF3175 and ADIS16470 were connected.
  
 Customers who have their own custom AMR will find a special guide in [WORKING WITH NON-EIC AMR](https://github.com/ArrowElectronics/Robotics_AMR/wiki/) on how to integrate their AMR with the system mentioned in this guide. This section also discusses software changes so that this system can be customized to their needs.
+
+## Overview System
+Figure 1 shows a high-level system block diagram of an AMR navigation system based on ToF. The entire software stack is designed with the Robot Operating System (ROS). In our AMR, the AGX Orin kit served as the core processor, on which all the ROS2 Humble nodes through docker ran, and the AMR's motion was controlled. As external sensors, ADTF3175 and ADIS16470 were connected to AGX Orin. The ADTF3175 is equipped with an I.MX8 embedded board that includes sensor driver and ROS node packages. It is USB-connected to the AGX Orin and publishes all topics in ROS1 format.
+
+ 
+Figure 1: AMR Navigation system block diagram
+
+Because the system was developed in ROS2, we used the ros1 bridge package inside AGX Orin to port ToF's ROS1 topics to ROS2. Other ROS2 Humble nodes that are used for navigation include the RTAB-Map node, the ROBOT LOCALIZATION node, the NAV2 node, and the IMU Driver node are running inside ROS2 humble docker container as shown in above figure 1.   
+
+In EIC developed AMR, the lower-level motor control and wheel odometry was handled using micro-ROS agent. On Jetson AGX Orin, there was a micro-ROS agent running which communicates with a microcontroller over the serial interface. Furthermore, microcontroller sends the control signal coming from Jetson to the motor driver and gives wheel encoder feedback to Jetson. This setup is applicable to only EIC developed AMR. For any custom AMR the setup for handling lower-level motor control and wheel encoder feedback mechanism might differ. For the detail one can refer blog: https://www.einfochips.com/gtc2023/control-your-robot-using-micro-ros-and-nvidia-jetson-kit/
+  
+Please note that RTAB-Map takes external odometry as input to utilize its SLAM (Simultaneous Localization and Mapping) algorithm. In EIC developed AMR, we used wheel odometry as an external odometry source. We used sensor fusion to improve the odometry by combining IMU data with wheel odometry using ROBOT_LOCALIZATION (EKF) package.
