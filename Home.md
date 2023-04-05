@@ -26,8 +26,9 @@ Customers who have their own custom AMR will find a special guide in [WORKING WI
 # Overview System
 Figure 1 shows a high-level system block diagram of an AMR navigation system based on ToF. The entire software stack is designed with the Robot Operating System (ROS). In our AMR, the AGX Orin kit served as the core processor, on which all the ROS2 Humble nodes through docker ran, and the AMR's motion was controlled. As external sensors, ADTF3175 and ADIS16470 were connected to AGX Orin. The ADTF3175 is equipped with an I.MX8 embedded board that includes sensor driver and ROS node packages. It is USB-connected to the AGX Orin and publishes all topics in ROS1 format.
 
+![image](https://user-images.githubusercontent.com/117731413/230108386-86992628-b12c-486c-9a3b-4ebcebd348f3.png)
  
-Figure 1: AMR Navigation system block diagram
+[AMR Navigation system block diagram](https://user-images.githubusercontent.com/117731413/230108386-86992628-b12c-486c-9a3b-4ebcebd348f3.png)
 
 Because the system was developed in ROS2, we used the ros1 bridge package inside AGX Orin to port ToF's ROS1 topics to ROS2. Other ROS2 Humble nodes that are used for navigation include the RTAB-Map node, the ROBOT LOCALIZATION node, the NAV2 node, and the IMU Driver node are running inside ROS2 humble docker container as shown in above figure 1.   
 
