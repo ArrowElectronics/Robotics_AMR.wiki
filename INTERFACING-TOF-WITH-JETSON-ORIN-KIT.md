@@ -9,7 +9,7 @@
 
 ## Interface connection
 
-* Use Type-C to USB connector to connect ADTF3175 with AGX Orin kit. Type-C end goes to ADTF3175, and USB goes to AGX Orin kit as shown in image.
+* Use Type-C to USB connector to connect EVAL-ADTF3175D-NXZ Time of Flight sensor with AGX Orin kit. Type-C end goes to EVAL-ADTF3175D-NXZ Time of Flight sensor, and USB goes to AGX Orin kit as shown in image.
 After connection follow the further steps given in section 4.2 to enable depth and IR data from Sensor. 
 
 
