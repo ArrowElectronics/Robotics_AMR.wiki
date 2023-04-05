@@ -16,7 +16,7 @@ After connection follow the further steps given in section 4.2 to enable depth a
 
 ## Step by Step Instructions 
 
-1. To start running ToF, login to ADTF3175 i.MX8 by running on AGX Orin terminal
+1. To start running ToF, login to EVAL-ADTF3175D-NXZ Time of Flight sensor i.MX8 by running on AGX Orin terminal
 ```
 ssh analog@10.42.0.1
 password-analog
