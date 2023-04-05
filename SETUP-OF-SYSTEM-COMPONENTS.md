@@ -1,6 +1,6 @@
 # [Setup Requirements for software and hardware components](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-requirements)  
 
-These are the high-level hardware and software changes required for AGX Orin, ToF, and IMU. :
+These are the high-level hardware and software changes required for Nvidia AGX Orin, ToF, and IMU. :
 
 * 	[How to setup Nvidia AGX Orin](https://github.com/ArrowElectronics/Robotics_AMR/wiki/)     
   1.  Flash the Orin board.
@@ -81,7 +81,7 @@ ROS2 galactic installation:[ ClickHere](https://docs.ros.org/en/galactic/Install
         source /opt/ros/galactic/setup.bash
         ros2 run demo_nodes_py listener
 
-If you are getting logs as per figure shown below, the installation is done properly.
+If you are getting logs as per [figure](https://user-images.githubusercontent.com/117731413/229514063-401088dc-757e-49fb-bfc9-c9031d614b75.png) shown below, the installation is done properly.
 
 ![image](https://user-images.githubusercontent.com/117731413/229514063-401088dc-757e-49fb-bfc9-c9031d614b75.png)
 	
