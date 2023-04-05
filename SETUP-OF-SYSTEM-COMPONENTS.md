@@ -1,6 +1,6 @@
  ## Software and hardware requirements
 
-Please see here for information on [software and hardware requirements](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-requirements) -  for AMR 
+Please see here for information on [software and hardware requirements](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-requirements)
 
 ## Setup Nvidia AGX Orin, ToF, and IMU
 
