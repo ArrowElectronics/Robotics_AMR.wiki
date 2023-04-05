@@ -9,7 +9,7 @@ This site is meant for robotics developers, who want to perform autonomous mobil
 
 # Table of Contents
 
-[This Section](#Overview System) contains brief details about the system block diagram, which shows how the various parts are interconnected.
+[This Section](##Overview System) contains brief details about the system block diagram, which shows how the various parts are interconnected.
  
 One must set up prerequisites for the AGX Orin kit, ADTF3175 module, and ADIS16470 IMU before running the entire navigation pipeline. Information on ROS2 setup and necessary dependent software packages can be found in [Software requirements](https://github.com/ArrowElectronics/Robotics_AMR/wiki/). To avoid any software dependency errors in the future, we advise carefully following this step. [Setup for ToF](https://github.com/ArrowElectronics/Robotics_AMR/wiki/) provides the standard method of flashing an image for the ADTF3175. To connect the inertial measurement unit ADIS16470 via USB on AGX Orin, an additional connection is needed. In [Setup for IMU](https://github.com/ArrowElectronics/Robotics_AMR/wiki/), the specific setup instructions for ADIS16470 are provided.
  
