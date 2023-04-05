@@ -27,7 +27,7 @@ SCLK | 4 | 2  | SCLK
 MISO | 5 | 4  | MISO
 3.3V | 6 | 11 | 3.3V
 
-Connect both the modules as mentioned in above table.
+**Connect both the modules as mentioned in above table.**
 
 ![image](https://user-images.githubusercontent.com/117731413/229531405-3c58494c-a9da-4ae2-bc6f-c837efffc65c.png)
 
