@@ -1,8 +1,10 @@
- ## Software and hardware requirements
+# Software and hardware requirements
 
 Please see here for information on [software and hardware requirements](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-requirements)
 
-## Setup Nvidia AGX Orin, ToF, and IMU
+***
+
+# Setup Nvidia AGX Orin, ToF, and IMU
 
 These are the high-level hardware and software changes required for Nvidia AGX Orin, ToF, and IMU 
 
@@ -19,8 +21,10 @@ These are the high-level hardware and software changes required for Nvidia AGX O
   1.  Connection between IMU and USB-ISS module
   2.  Connect IMU to AGX board using USB cable
 
+***
 # How to setup Nvidia AGX Orin 
 This section describes steps to bring up AGX Orin kit, how to install ROS2 and its dependencies. 
+
 ## Flashing of Jetpack v5.0.2
 
  1.  To get jetpack 5.0.2, install Nvidia SDK (Software Development Kit) manager in Ubuntu 20.04. You can’t install jetpack 5.0.2 with Ubuntu 18.04 or 
