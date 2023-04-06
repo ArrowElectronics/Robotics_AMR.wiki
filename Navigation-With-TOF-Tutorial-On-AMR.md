@@ -70,7 +70,7 @@
 
 # Instructions/Conventions/Errors
 
-- If anyone working with the ROS2 Galactic system is necessary, follow the instructions in [section 3.2.4]() and redo all the above procedures in an 
+- If anyone working with the ROS2 Galactic system is necessary, follow the instructions in [Galactic Docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Galactic-Docker-Setup) and redo all the above procedures in an 
   equivalent way using the ROS2 Galactic Docker.
 - In our experiment it was found that RTAB-Map performance was varied in Humble and Galactic. Kindly contact us for more information.
 
