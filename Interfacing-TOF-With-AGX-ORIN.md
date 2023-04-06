@@ -4,7 +4,7 @@
 # Interface connection
 
 - Use Type-C to USB connector to connect [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) Time of Flight sensor with AGX Orin kit. Type-C end goes to [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) Time of Flight sensor, and USB goes to AGX Orin kit as shown in image.
-- After connection follow the further steps given in [section 4.2]() to enable depth and IR data from Sensor. 
+- After connection follow the further steps given in [Steps of enable Ros2 topics of TOF](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-AGX-ORIN) to enable depth and IR data from Sensor. 
 
 > Note- [Click here](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-setup-ToF) for Setup TOF and AGX ORIN 
 
@@ -64,7 +64,7 @@ source /opt/ros/galactic/setup.bash
 
 ## Visualization of Depth and IR images in RQT
 
-6. Here, the timestamps on ROS2 topics coming from i.MX8 board will be different from AGX Orin ROS2 timestamps. To synchronize the topics run the following script inside docker (refer section 3.2.3 for docker info). First open a new docker terminal. 
+6. Here, the timestamps on ROS2 topics coming from i.MX8 board will be different from AGX Orin ROS2 timestamps. To synchronize the topics run the following script inside docker (refer [Humble Docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Humble-Docker-Setup) for docker info). First open a new docker terminal. 
 
 ```
 docker exec -it ros2-humble-jammy bash
