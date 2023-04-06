@@ -35,7 +35,7 @@ If container is not running, then refer [Humble Docker](https://github.com/Arrow
           docker exec -it ros2-humble-jammy bash
           cd ros2_ws/
           colcon build 
-          (Optional, if not done)
+          //(Optional, if not done)
           source install/setup.bash
           ros2 launch eic_bringup_utils image_proc.launch.py
 ```
