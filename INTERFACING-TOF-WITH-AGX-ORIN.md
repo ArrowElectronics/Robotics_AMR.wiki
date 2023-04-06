@@ -1,12 +1,10 @@
-# Interfacing ToF with Jetson Orin
 
 ![image](https://user-images.githubusercontent.com/117731413/229698307-a2860c56-3cd3-4617-8c9d-8d0b5906ba97.png)
-
 
 # Interface connection
 
 - Use Type-C to USB connector to connect [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) Time of Flight sensor with AGX Orin kit. Type-C end goes to [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) Time of Flight sensor, and USB goes to AGX Orin kit as shown in image.
-- After connection follow the further steps given in section 4.2 to enable depth and IR data from Sensor. 
+- After connection follow the further steps given in [section 4.2]() to enable depth and IR data from Sensor. 
 
 # Step by Step Instructions 
 
