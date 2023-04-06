@@ -29,7 +29,7 @@ roslaunch adi_adtf31xx_sensor adi_adtf31xx_sensor.launch
 ![image](https://user-images.githubusercontent.com/117731413/229544815-97911337-6b46-46f2-aaca-57f32f064570.png)
 
 
-2. To enable ToF topics in ROS2 Humble in AGX Orin, a docker container [section 3.2.3]() is used. Please follow the steps given [section 3.2.3]() to build a docker container.
+2. To enable ToF topics in ROS2 Humble in AGX Orin, a docker container [Humble Docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Humble-Docker-Setup) is used. Please follow the steps given [Humble Docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Humble-Docker-Setup) to build a docker container.
 
 3. To go inside docker container, run in a terminal
 
@@ -51,7 +51,7 @@ ros2 run ros1_bridge dynamic_bridge --bridge-all-1to2-topics
 ``` 
 source /opt/ros/galactic/setup.bash
 ```
-- after this command ros2 not found kindly first download galactic in the machine by following [3.2.2]().
+- after this command ros2 not found kindly first download galactic in the machine by following [Ros2 Galactic](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Setup-of-System-Components).
 
 ## ros2 topic list of ToF camera
 
@@ -87,7 +87,7 @@ ros2 topic list
 ros2 topic echo <topic_name>
 ```
 # Instructions/Challenges/Errors
-- If anyone working with the ROS2 Galactic system is necessary, follow the instructions in [section 3.2.4]() and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
+- If anyone working with the ROS2 Galactic system is necessary, follow the instructions in [Galactic Docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Galactic-Docker-Setup) and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
 - If there is issue in data visualization, please check if the ToF node is running. 
 - Sometimes ros1_bridge disconnection happens, if there is any problem, please check ros1_bridge is also running.
 - If any node is not running, kindly kill it and re-run the node with the given above commands.
