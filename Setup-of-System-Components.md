@@ -74,22 +74,22 @@ This section describes steps to bring up AGX Orin kit, how to install ROS2 and i
 
 ## ROS2 Galactic setup on AGX Orin native OS   	
 
-For the engineers who are operating their AMR remotely takes SSH of the AMR. To visualize all the ROS2 topics, map and navigations process on RVIZ2 (a visualization tool) one need ROS2 system on the AGX Orin’s native OS. As of current date the Jetpack version provides a system with Ubuntu 20.04. For this jetpack version ROS2 galactic has the support to install from Debian. So, we recommend to use ROS2 galactic on AGX Orin only for visualization purposes. Note, that all the SLAM and Navigation algorithms works on a docker with ROS2 humble.
+- For the engineers who are operating their AMR remotely takes SSH of the AMR. To visualize all the ROS2 topics, map and navigations process on RVIZ2 (a visualization tool) one need ROS2 system on the AGX Orin’s native OS. As of current date the Jetpack version provides a system with Ubuntu 20.04. For this jetpack version ROS2 galactic has the support to install from Debian. So, we recommend to use ROS2 galactic on AGX Orin only for visualization purposes. Note, that all the SLAM and Navigation algorithms works on a docker with ROS2 humble.
 
 ROS2 galactic installation:[ ClickHere](https://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Debians.html)
 
-### Follow these steps to check ROS2 is installed or not
+- Follow these steps to check ROS2 is installed or not
    Open a terminal and execute
-
+```
         source /opt/ros/galactic/setup.bash
         ros2 run demo_nodes_cpp talker
-
+```
    Open another terminal
-
+```
         source /opt/ros/galactic/setup.bash
         ros2 run demo_nodes_py listener
-
-If you are getting logs as per [figure](https://user-images.githubusercontent.com/117731413/229514063-401088dc-757e-49fb-bfc9-c9031d614b75.png) shown below, the installation is done properly.
+```
+- If you are getting logs as per [figure](https://user-images.githubusercontent.com/117731413/229514063-401088dc-757e-49fb-bfc9-c9031d614b75.png) shown below, the installation is done properly.
 
 ![image](https://user-images.githubusercontent.com/117731413/229514063-401088dc-757e-49fb-bfc9-c9031d614b75.png)
 	
