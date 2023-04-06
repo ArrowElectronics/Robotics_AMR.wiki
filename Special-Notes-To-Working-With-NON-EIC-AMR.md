@@ -65,35 +65,35 @@ global_costmap:
       or
       footprint: "[[0.48, 0.34], [0.48, -0.34], [-0.29, -0.34], [-0.29, 0.34]]"
 ```
-> Note: For circular robots use “robot_radius” and for rectangular robots use “footprint” in terms of length and width as a tuning parameter.
+> Note: circular robots use “robot_radius” and for rectangular robots use “footprint” in terms of length and width as a tuning parameter.
  
 - Odometry source
    - We used /odom topic for wheel odometry and /odometry/filtered for sensor fused odometry.
  
 - If any custom AMR has different topics providing odometry change the remapping in the following files:
-   -For wheel odometry change in the file /home/analog/ros2_ws/src/eic_bringup_utils/launch/rtabmap_wheelodom_nav2.launch.py
+   - For wheel odometry change in the file /home/analog/ros2_ws/src/eic_bringup_utils/launch/rtabmap_wheelodom_nav2.launch.py
 ```
-        remappings=
-[
-('scan_cloud', '/cloud'),
+            remappings=
+            [
+                ('scan_cloud', '/cloud'),
             	('odom', '/Custom_odom_topic_name),
             ],
 ```
 - Similar change in the file
-  ```
- /home/analog/ros2_ws/src/eic_bringup_utils/launch/rtabmap_sensorfusion_odom.launch.py
-        remappings=[
+    > /home/analog/ros2_ws/src/eic_bringup_utils/launch/rtabmap_sensorfusion_odom.launch.py
+ ```
+       remappings=
+            [
             ('scan_cloud', '/cloud'),
             ('odom', '/custom_fused_odometry_topic),   
             ],
   ```
 - For IMU check device name it is attached
- 
    - Check ls /dev/tty. Default USB port set for imu is /dev/ttyACM0. If IMU is attached to ACM1 or any USBX port change in the following file:
-     
+ 
      > /home/analog/ros2_ws/src/imu_driver/src/adis16470_node_ros2.cpp
+    
      ```
      std::string device_ {std::string("/dev/ttyACM0")}; 
-
      ```
 - Change /dev/ttyACM0 to appropriate port id.
