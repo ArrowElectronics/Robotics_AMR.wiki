@@ -5,8 +5,11 @@
   -  Global planner parameters: The global planner is responsible for planning the AMR’s path from the start position to the goal position.
   - Local planner parameters: The local planner is responsible for navigating the AMR along the planned path while avoiding obstacles in real-time.
   - Costmap parameters: The costmap is a representation of the AMR's environment that is used by the planners to navigate.  
--  Make sure URDF (Unified Robotics Description Format) is updated to include all sensor transforms  . To make sure, check all the TF links are visible 
-   in RVIZ2 by running $ ros2 run rviz2 rviz2  
+-  Make sure URDF (Unified Robotics Description Format) is updated to include all sensor transforms . To make sure, check all the TF links are visible. 
+   in RVIZ2 by running 
+    ```
+    ros2 run rviz2 rviz2
+    ```
 - AMR should provide an odometry source. The odometry source can be a wheel odometry, lidar based odometry or visual odometry etc.
 - Fix the position of ToF on AMR  
   - Mount the ToF sensor on the front side of the AMR: This will provide a clear and unobstructed view of the environment ahead of the AMR, which is 
@@ -43,6 +46,7 @@
     > /home/analog/ros2_ws/src/eic_bringup_utils/config/nav2_params_RPP.yaml
  
 - Check the following parameters in .yaml file and replaced their value according to custom AMR  
+
 ``` 
 bt_navigator:
   ros__parameters:
