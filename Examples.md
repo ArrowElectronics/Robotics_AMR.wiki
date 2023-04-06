@@ -1,4 +1,4 @@
-There are multiple Experiments performs.  
+We have conducted several experiments and are presenting our findings.
 
 # [Interfacing TOF With RTAB-MAP](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-RTABMAP)
 - [Interface connection](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-RTABMAP)
