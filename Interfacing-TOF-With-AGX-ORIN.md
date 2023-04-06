@@ -87,7 +87,7 @@ Note: Data will remain the same, only timestamps will be updated. It can be chec
 ros2 topic echo <topic_name>
 ```
 # Instructions/Challenges/Errors
-- If anyone working with the ROS2 Galactic system is necessary, follow the instructions in section 3.2.4 and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
+- If anyone working with the ROS2 Galactic system is necessary, follow the instructions in [section 3.2.4]() and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
 - If there is issue in data visualization, please check if the ToF node is running. 
 - Sometimes ros1_bridge disconnection happens, if there is any problem, please check ros1_bridge is also running.
 - If any node is not running, kindly kill it and re-run the node with the given above commands.
