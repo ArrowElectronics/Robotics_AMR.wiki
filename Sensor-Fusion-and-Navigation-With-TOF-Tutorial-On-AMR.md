@@ -1,6 +1,6 @@
 # Interface connection
 
-- This section provides complete tutorial guide for performing navigation using ToF and sensor fusion on AMR. Here, the examples and test cases are given with respect to EIC developed AMR (Aritra).
+- This section provides complete tutorial guide for performing navigation using ToF and sensor fusion on AMR. Here, the examples and test cases are given with respect to EIC developed AMR.
 
 ***
 
@@ -9,14 +9,15 @@
 - **Pipeline to create map and estimate odometry using ToF, RTAB-Map and sensor fusion odometry**
 
 ***
-- The whole pipeline will remain the same as shown in section 6.1. The one difference here is that wheel odometry source is coming from AMR as /odometry/filtered topic that is coming from sensor fusion package.
 
 # Step by Step Instructions 
 
 - To enable sensor fusion:
-  - Enable IMU by following steps given in section 5
-  - Make sure wheel odometry data is coming from AMR as a topic /odom   by using command $ ros2 topic echo /odom
-
+  - Enable IMU by following steps given in [IMU Interfacing with AGX ORIN](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-IMU-With-AGX-ORIN)
+  - Make sure wheel odometry data is coming from AMR as a topic /odom   by using command
+```
+   ros2 topic echo /odom
+```
 - Start a ROS2 humble docker container 
 ```
         docker exec -it ros2-humble-jammy bash
@@ -88,7 +89,7 @@
 
 # Instructions/Conventions/Errors
 
-- If anyone working with the ROS2 Galactic system is necessary, follow the instructions in [section 3.2.4]() and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
+- If anyone working with the ROS2 Galactic system is necessary, follow the instructions in [Galactic Docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Galactic-Docker-Setup) and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
 - In our experiment it was found that RTAB-Map performance was varied in Humble and Galactic. Kindly contact us for more information.
 
 
