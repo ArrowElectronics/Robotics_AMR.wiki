@@ -1,5 +1,5 @@
 # Interface connection
--This section provides a complete tutorial guide for performing navigation using ToF on AMR. Here, the examples and test cases are given with respect to EIC developed AMR.
+- This section provides a complete tutorial guide for performing navigation using ToF on AMR. Here, the examples and test cases are given with respect to EIC developed AMR.
 
 ![image](https://user-images.githubusercontent.com/117731413/229708364-c3d9e159-32fe-46ff-b385-92459dc38c11.png)
 
@@ -64,7 +64,7 @@
 ![image](https://user-images.githubusercontent.com/117731413/229713638-d200f17a-97f9-4d55-a63c-1c16ae0eb38a.png)
 
 
-- Note: During this experiment, we found that RTABMAP was running more stable on galactic release compared to its humble release for both RTABMAP and 
+> Note: During this experiment, we found that RTABMAP was running more stable on galactic release compared to its humble release for both RTABMAP and 
       RTABMAP_ROS. 
 
 # Instructions/Conventions/Errors
