@@ -43,7 +43,9 @@ docker exec -it ros2-humble-jammy bash
 source ros1_utils/ros1_bridge_ws/install/setup.bash 
 ros2 run ros1_bridge dynamic_bridge --bridge-all-1to2-topics
 ```
-> Note-Ignore the warning – failed to create 2to1 bridge
+> Note-Ignore the warning – failed to create 2to1 bridge.
+Kindly set environment Variable ROS_MASTER_URI=http://10.42.0.1/11311
+
 
 - Once it is successful running, all the ToF topics will be visible in ROS2 format. 
 - It can be checked outside docker by running ros2 topic list
