@@ -10,13 +10,13 @@
 - To enable IMU topics in ROS2 Humble in AGX Orin, a docker container [Setup of Humble docker]() is used. Please follow the steps given [Setup of Humble docker]() to build a docker container.
 To Start IMU follow these steps:
 
-	- Start a ROS2 humble docker container refer [Setup of Humble docker](). 
-          
-          ```
+- Start a ROS2 humble docker container refer [Setup of Humble docker](). 
+    
+```
            docker exec -it ros2-humble-jammy bash
           
-          ```
-        - After going inside docker container
+```
+- After going inside docker container
 
 ```
          cd ~/ros2_ws/
