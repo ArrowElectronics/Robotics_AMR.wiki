@@ -7,46 +7,24 @@ There are various software stacks used for the complete use cases. Here is the l
 * [RTABMap Humble](https://github.com/introlab/rtabmap/tree/humble-devel)
 * [RTABMap ROS Humble](https://github.com/introlab/rtabmap_ros/tree/humble-devel)
 * [Robot_localization Humble](https://index.ros.org/p/robot_localization/)
-* [ROS2 Humble docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-humble-docker-setup)
-* [ROS2 Galactic docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/ROS2-Galactic-docker)
-* [Ros1_bridge](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_new#_Resources) 
+* [ROS2 Humble docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Humble-Docker-Setup)
+* [ROS2 Galactic docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Galactic-Docker-Setup)
+* [Ros1_bridge](https://github.com/ros2/ros1_bridge) 
 
 ## Hardware requirements
 These are the hardware specifications needed to perform AMR navigation.
 
-
-
-
-
 ![image](https://user-images.githubusercontent.com/117731413/229495297-9fa95c0e-a9aa-44a7-a111-f89c8decdbf9.png)
 * ADTF3175 Time-of-Flight sensor
-
-
-
-
+***
 ![image](https://user-images.githubusercontent.com/117731413/229495342-9887fd1f-8cc3-49f0-a876-9d81d5c2ac72.png)
 * Nvidia Jetson AGX Orin dev kit
-
-
-
-
-
-
+***
 ![image](https://user-images.githubusercontent.com/117731413/229495370-689304fe-5271-4790-b77a-69e677fceadf.png)
 * ADIS16470 Inertial measurement unit
-
-
-
-
-
+***
 ![image](https://user-images.githubusercontent.com/117731413/229495399-eea044f5-7a72-4f69-9f02-281ff3179174.png)
 * USB-ISS converter for IMU
-
-
-
-
-
-
+***
 ![image](https://user-images.githubusercontent.com/117731413/229495430-c7ac9ab7-3780-4233-90b4-80548b2a3a28.png)
-
 * USB-CDC cable for IMU
