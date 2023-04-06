@@ -5,7 +5,7 @@
 
 [**Pipeline to create map and estimate odometry using ToF, RTAB-Map and wheel odometry**](https://user-images.githubusercontent.com/117731413/229708364-c3d9e159-32fe-46ff-b385-92459dc38c11.png)
 
-- The whole pipeline will remain similar as shown in section 6.1. The one difference here is that wheel odometry source is coming from AMR as_ /odom_ topic.
+- The whole pipeline will remain similar as shown in Figure[] . The one difference here is that wheel odometry source is coming from AMR as_ /odom_ topic.
 
 # Step by Step Instructions
 
