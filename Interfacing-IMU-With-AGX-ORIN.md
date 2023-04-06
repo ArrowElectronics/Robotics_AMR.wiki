@@ -14,15 +14,13 @@ To Start IMU follow these steps:
     
 ```
            docker exec -it ros2-humble-jammy bash
-          
 ```
 - After going inside docker container
 
 ```
          cd ~/ros2_ws/
          source install/setup.bash
-         colcon build 
-         (Optional, if not done)
+         colcon build //(Optional, if not done)
          source install/setup.bash
 ```
 # Test cases and examples
@@ -41,13 +39,13 @@ To Start IMU follow these steps:
 ```
 - You will see these topics coming from IMU.
 
-         /imu
-        /temperature
+ >       /imu
+ >       /temperature
 
 - To see more detailed information of any topic you can use “echo” command as shown below:
-
+```
          ros2 topic echo /imu
-
+```
  Content of the “/imu” topic.
 
 # Instructions/Challenges/Errors
@@ -56,4 +54,4 @@ To Start IMU follow these steps:
 
 - If you get a warning “no return statement in function returning non-void” or “control reaches end of non-void function” just ignore it.
 
-[IMU Interfacing]()
+[IMU Interfacing with Orin Kit](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-IMU-With-AGX-ORIN)
