@@ -29,7 +29,7 @@ roslaunch adi_adtf31xx_sensor adi_adtf31xx_sensor.launch
 ![image](https://user-images.githubusercontent.com/117731413/229544815-97911337-6b46-46f2-aaca-57f32f064570.png)
 
 
-2. To enable ToF topics in ROS2 Humble in AGX Orin, a docker container (section 3.2.3) is used. Please follow the steps given section 3.2.3 to build a docker container.
+2. To enable ToF topics in ROS2 Humble in AGX Orin, a docker container [section 3.2.3]() is used. Please follow the steps given [section 3.2.3]() to build a docker container.
 
 3. To go inside docker container, run in a terminal
 
@@ -86,9 +86,7 @@ Note: Data will remain the same, only timestamps will be updated. It can be chec
 ```
 ros2 topic echo <topic_name>
 ```
-
 # Instructions/Challenges/Errors
-
 - If anyone working with the ROS2 Galactic system is necessary, follow the instructions in section 3.2.4 and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
 - If there is issue in data visualization, please check if the ToF node is running. 
 - Sometimes ros1_bridge disconnection happens, if there is any problem, please check ros1_bridge is also running.
