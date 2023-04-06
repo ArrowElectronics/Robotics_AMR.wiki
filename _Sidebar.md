@@ -22,7 +22,7 @@
 
   - [Setup for IMU]()
 
-> [Interfacing with AGX ORIN kit]()
+> [Interfacing with AGX ORIN kit](https://github.com/ArrowElectronics/Robotics_AMR/wiki/INTERFACING-AGX-ORIN)
   - [INTERFACING TOF WITH JETSON ORIN KIT]()
      - Interface connection
      - Step by Step Instructions
