@@ -22,12 +22,12 @@
 
   - [Setup for IMU](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-Setup-IMU)
 
-> [Interfacing with AGX ORIN kit](https://github.com/ArrowElectronics/Robotics_AMR/wiki/INTERFACING-AGX-ORIN)
-  - [INTERFACING TOF WITH JETSON ORIN KIT](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-AGX-ORIN)
+> [Interfacing with AGX ORIN] (https://github.com/ArrowElectronics/Robotics_AMR/wiki/INTERFACING-AGX-ORIN)
+  - [INTERFACING TOF WITH JETSON ORIN](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-AGX-ORIN)
      - [Interface connection](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-AGX-ORIN)
      - [Step by Step Instructions](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-AGX-ORIN)
      - [Instructions/Challenges/Errors](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-AGX-ORIN)
-  - [INTERFACING IMU WITH JETSON ORIN KIT](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-IMU-With-AGX-ORIN)
+  - [INTERFACING IMU WITH JETSON ORIN](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-IMU-With-AGX-ORIN)
      - [Interface connection](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-IMU-With-AGX-ORIN)
      - [Step by Step Instructions](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-IMU-With-AGX-ORIN)
      - [Test cases and examples](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-IMU-With-AGX-ORIN)
