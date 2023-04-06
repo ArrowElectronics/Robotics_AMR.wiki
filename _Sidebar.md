@@ -40,6 +40,6 @@
      - [Step by Step Instructions](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Sensor-Fusion-and-Navigation-With-TOF-Tutorial-On-AMR)
      - [Test cases and examples](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Sensor-Fusion-and-Navigation-With-TOF-Tutorial-On-AMR)
      - [Instructions/Challenges/Errors](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Sensor-Fusion-and-Navigation-With-TOF-Tutorial-On-AMR)
-  - [Guidelline for Working With Non-EIC AMR](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Special-Notes-To-Working-With-NON-EIC-AMR)
+  - [Guideline for Working With Non-EIC AMR](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Special-Notes-To-Working-With-NON-EIC-AMR)
      - [High level changes required to work with Custom AMR](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Special-Notes-To-Working-With-NON-EIC-AMR)
      - [How to integrate the system with Custom AMR ?](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Special-Notes-To-Working-With-NON-EIC-AMR)
