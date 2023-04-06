@@ -12,7 +12,7 @@
 
 - AMR [Overview system](https://github.com/ArrowElectronics/Robotics_AMR/wiki#overview-system) contains brief details about the system block diagram, which shows how the various parts are interconnected.
  
-- One must set up prerequisites for the AGX Orin kit, [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) module, and ADIS16470 IMU before running the entire navigation pipeline. Information on ROS2 setup and necessary dependent software packages can be found in [Software requirements](https://github.com/ArrowElectronics/Robotics_AMR/wiki/). 
+- One must set up prerequisites for the AGX Orin kit, [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) module, and ADIS16470 IMU before running the entire navigation pipeline. Information on ROS2 setup and necessary dependent software packages can be found in [Software requirements](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-Requirements). 
 - To avoid any software dependency errors in the future, we advise carefully following this step. [Setup for ToF](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-Setup-ToF) provides the standard method of flashing an image for the [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz). 
 - To connect the inertial measurement unit [ADIS16470](https://www.analog.com/en/products/adis16470.html)via USB on AGX Orin, an additional connection is needed. In [Setup for IMU](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-Setup-IMU), the specific setup instructions for ADIS16470 are provided.
  
