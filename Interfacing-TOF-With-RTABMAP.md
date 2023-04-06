@@ -1,4 +1,4 @@
-## Block diagram 
+## Interface Connection
 
 This section provides information about how RTAB-Map works with ToF data without having AMR. Here, RTAB-Map relies on external odometry which is provided from the ICP odometry source using the point cloud.
 
