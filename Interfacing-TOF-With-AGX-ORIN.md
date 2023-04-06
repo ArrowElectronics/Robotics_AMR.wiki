@@ -6,7 +6,7 @@
 - Use Type-C to USB connector to connect [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) Time of Flight sensor with AGX Orin kit. Type-C end goes to [EVAL-ADTF3175D-NXZ](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz) Time of Flight sensor, and USB goes to AGX Orin kit as shown in image.
 - After connection follow the further steps given in [section 4.2]() to enable depth and IR data from Sensor. 
 
-Note- [Click here](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-setup-ToF) for Setup TOF and AGX ORIN 
+> Note- [Click here](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-setup-ToF) for Setup TOF and AGX ORIN 
 
 # Step by Step Instructions 
 
@@ -36,14 +36,14 @@ roslaunch adi_adtf31xx_sensor adi_adtf31xx_sensor.launch
 ```
 docker exec -it ros2-humble-jammy bash
 ```
-**Note: Every time a new docker terminal is required run the above command in a separate terminal**
+> Note: Every time a new docker terminal is required run the above command in a separate terminal
 
 4. Start ros1_bridge by running following command inside docker /home/analog/.
 ```
 source ros1_utils/ros1_bridge_ws/install/setup.bash 
 ros2 run ros1_bridge dynamic_bridge --bridge-all-1to2-topics
 ```
-**Note-Ignore the warning – failed to create 2to1 bridge**
+> Note-Ignore the warning – failed to create 2to1 bridge
 
 - Once it is successful running, all the ToF topics will be visible in ROS2 format. 
 - It can be checked outside docker by running ros2 topic list
@@ -51,7 +51,7 @@ ros2 run ros1_bridge dynamic_bridge --bridge-all-1to2-topics
 ``` 
 source /opt/ros/galactic/setup.bash
 ```
-- after this command ros2 not found kindly first download galactic in the machine by following 3.2.2.
+- after this command ros2 not found kindly first download galactic in the machine by following [3.2.2]().
 
 ## ros2 topic list of ToF camera
 
@@ -59,7 +59,7 @@ source /opt/ros/galactic/setup.bash
 
 5. The data can be visualized by running rqt in Orin terminal, 
 		rqt > plugins > Visualization > Image View
- 
+  
 ![image](https://user-images.githubusercontent.com/117731413/229548696-c109f354-836e-4741-8fe9-eece1bb29052.png)
 
 ## Visualization of Depth and IR images in RQT
@@ -81,7 +81,7 @@ ros2 topic list
 
 ## ros2 topic list after synchronization
 
-Note: Data will remain the same, only timestamps will be updated. It can be checked by running:
+> Note: Data will remain the same, only timestamps will be updated. It can be checked by running:
 
 ```
 ros2 topic echo <topic_name>
