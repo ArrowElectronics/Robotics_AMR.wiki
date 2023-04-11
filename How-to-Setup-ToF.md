@@ -4,7 +4,7 @@
 - A workstation which can be used to flash the image to SD card
 
 # Steps to flash the image (Windows and Linux machines)
-- Download the ADI ToF image from : [sdcard_image_for_TOF.zip](https://arrowelectronics.sharepoint.com/:u:/r/sites/Robotics/Shared%20Documents/General/ADI_phase_I/Shared%20with%20ADI/sdcard_image_for_TOF.zip?csf=1&web=1&e=KTvRKN)
+- Download the ADI ToF image from : [sdcard_image_for_TOF.zip](https://datastormdaq.s3.us-east-2.amazonaws.com/EIC-ADI/ros2-galactic-focal-release.tar)
 - Follow steps given in the link given below: 
 https://github.com/analogdevicesinc/ToF/blob/master/doc/sdcard_burn.md
 
