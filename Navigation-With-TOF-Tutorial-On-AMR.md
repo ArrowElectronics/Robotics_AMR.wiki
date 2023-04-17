@@ -10,7 +10,7 @@
 
 -  Prerequisites:
    - AMR is running with wheel odometry (_/odom_ topic should be present)
-   - ToF is running
+   - ToF is running [(**Refer section**)](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-RTABMAP)
    - Ros1_bridge is running inside docker
  
 -  Start a new ROS2 humble docker container terminal.
