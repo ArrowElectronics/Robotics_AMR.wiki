@@ -31,6 +31,16 @@ These are the hardware specifications needed to perform AMR navigation.
 * USB-CDC cable for IMU [Purchase link](https://www.digikey.in/en/products/detail/cui-devices/CBL-UA-UB-1/9838592?cur=INR&lang=en&utm_adgroup=Zombie%20SKUs&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Zombie%20SKUs&utm_term=&productid=9838592&gclid=CjwKCAjwitShBhA6EiwAq3RqA5vfYS0Hj433uH45nDaVP6Q06RaEzog628X_ORUETetEmvv9DWqychoCoUYQAvD_BwE)
 
 # How to buy
-[ADTF3175 TOF] ()
-[NVIDIA AGX ORIN] ()
-[ADIS16470 IMU] ()
+
+## ADTF3175 TOF
+ 
+[ToF Purchase Link] (https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices)
+
+* Kindly purchase Jetson AGX Orin kit as per your Regions
+[Jetson AGX Orin 64GB Developer Kit for IN, AU, PH, NZ Regions] (https://www.arrow.com/en/products/945-13730-0057-000/nvidia)
+[Jetson AGX Orin 64GB Developer Kit for US, CA, CN, TW, JP Regions](https://www.arrow.com/en/products/945-13730-0050-000/nvidia)
+[Jetson AGX Orin 64GB Developer Kit for UK, EU, RS, RU, IL, MY, VN, SG, HK, KR Regions](https://www.arrow.com/en/products/945-13730-0055-000/nvidia)
+[Jetson AGX Orin Developer Kit for MX, IN, AU, PH, and NZ Regions](https://www.arrow.com/en/products/945-13730-0007-000/nvidia)
+[Jetson AGX Orin Developer Kit for US, CA, CN, JP, TW Regions](https://www.arrow.com/en/products/945-13730-0000-000/nvidia)
+## ADIS16470 IMU
+ [IMU Purchase link] (https://www.arrow.com/en/products/adis16470pcbz/analog-devices)
