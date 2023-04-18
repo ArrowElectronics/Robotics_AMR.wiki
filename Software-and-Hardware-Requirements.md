@@ -1,4 +1,4 @@
-## Software requirements
+# Software requirements
 
 There are various software stacks used for the complete use cases. Here is the list of the same:
 * [Jetpack v5.0.2 on AGX Orin](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_new#_Setup_for_Nvidia)
@@ -11,7 +11,7 @@ There are various software stacks used for the complete use cases. Here is the l
 * [ROS2 Galactic docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Galactic-Docker-Setup)
 * [Ros1_bridge](https://github.com/ros2/ros1_bridge) 
 
-## Hardware requirements
+# Hardware requirements
 These are the hardware specifications needed to perform AMR navigation.
 
 ![image](https://user-images.githubusercontent.com/117731413/229495297-9fa95c0e-a9aa-44a7-a111-f89c8decdbf9.png)
@@ -31,3 +31,6 @@ These are the hardware specifications needed to perform AMR navigation.
 * USB-CDC cable for IMU [Purchase link](https://www.digikey.in/en/products/detail/cui-devices/CBL-UA-UB-1/9838592?cur=INR&lang=en&utm_adgroup=Zombie%20SKUs&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Zombie%20SKUs&utm_term=&productid=9838592&gclid=CjwKCAjwitShBhA6EiwAq3RqA5vfYS0Hj433uH45nDaVP6Q06RaEzog628X_ORUETetEmvv9DWqychoCoUYQAvD_BwE)
 
 # How to buy
+[ADTF3175 TOF] ()
+[NVIDIA AGX ORIN] ()
+[ADIS16470 IMU] ()
