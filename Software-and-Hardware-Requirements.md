@@ -34,14 +34,14 @@ These are the hardware specifications needed to perform AMR navigation.
 
 ## ADTF3175 TOF
  
-[ToF Purchase Link] (https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices)
+[ToF Purchase Link](https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices)
 
 ## Jetson AGX Orin
 * Kindly purchase Jetson AGX Orin kit as per your Regions
-  * [Jetson AGX Orin 64GB Developer Kit for IN, AU, PH, NZ Regions] (https://www.arrow.com/en/products/945-13730-0057-000/nvidia)
-  * [Jetson AGX Orin 64GB Developer Kit for US, CA, CN, TW, JP Regions] (https://www.arrow.com/en/products/945-13730-0050-000/nvidia)
-  * [Jetson AGX Orin 64GB Developer Kit for UK, EU, RS, RU, IL, MY, VN, SG, HK, KR Regions] (https://www.arrow.com/en/products/945-13730-0055-000/nvidia)
-  * [Jetson AGX Orin Developer Kit for MX, IN, AU, PH, and NZ Regions] (https://www.arrow.com/en/products/945-13730-0007-000/nvidia)
-  * [Jetson AGX Orin Developer Kit for US, CA, CN, JP, TW Regions] (https://www.arrow.com/en/products/945-13730-0000-000/nvidia)
+  * [Jetson AGX Orin 64GB Developer Kit for IN, AU, PH, NZ Regions](https://www.arrow.com/en/products/945-13730-0057-000/nvidia)
+  * [Jetson AGX Orin 64GB Developer Kit for US, CA, CN, TW, JP Regions](https://www.arrow.com/en/products/945-13730-0050-000/nvidia)
+  * [Jetson AGX Orin 64GB Developer Kit for UK, EU, RS, RU, IL, MY, VN, SG, HK, KR Regions](https://www.arrow.com/en/products/945-13730-0055-000/nvidia)
+  * [Jetson AGX Orin Developer Kit for MX, IN, AU, PH, and NZ Regions](https://www.arrow.com/en/products/945-13730-0007-000/nvidia)
+  * [Jetson AGX Orin Developer Kit for US, CA, CN, JP, TW Regions](https://www.arrow.com/en/products/945-13730-0000-000/nvidia)
 ## ADIS16470 IMU
- [IMU Purchase link] (https://www.arrow.com/en/products/adis16470pcbz/analog-devices)
+ [IMU Purchase link](https://www.arrow.com/en/products/adis16470pcbz/analog-devices)
