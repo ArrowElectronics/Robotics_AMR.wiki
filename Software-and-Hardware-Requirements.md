@@ -36,6 +36,7 @@ These are the hardware specifications needed to perform AMR navigation.
  
 [ToF Purchase Link] (https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices)
 
+## Jetson AGX Orin
 * Kindly purchase Jetson AGX Orin kit as per your Regions
 [Jetson AGX Orin 64GB Developer Kit for IN, AU, PH, NZ Regions] (https://www.arrow.com/en/products/945-13730-0057-000/nvidia)
 [Jetson AGX Orin 64GB Developer Kit for US, CA, CN, TW, JP Regions](https://www.arrow.com/en/products/945-13730-0050-000/nvidia)
