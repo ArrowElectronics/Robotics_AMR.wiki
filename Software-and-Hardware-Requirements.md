@@ -16,6 +16,7 @@ These are the hardware specifications needed to perform AMR navigation.
 
 ![image](https://user-images.githubusercontent.com/117731413/229495297-9fa95c0e-a9aa-44a7-a111-f89c8decdbf9.png)
 * ADTF3175 Time-of-Flight sensor
+
 ***
 ![image](https://user-images.githubusercontent.com/117731413/229495342-9887fd1f-8cc3-49f0-a876-9d81d5c2ac72.png)
 * Nvidia Jetson AGX Orin dev kit
@@ -28,3 +29,5 @@ These are the hardware specifications needed to perform AMR navigation.
 ***
 ![image](https://user-images.githubusercontent.com/117731413/229495430-c7ac9ab7-3780-4233-90b4-80548b2a3a28.png)
 * USB-CDC cable for IMU [Purchase link](https://www.digikey.in/en/products/detail/cui-devices/CBL-UA-UB-1/9838592?cur=INR&lang=en&utm_adgroup=Zombie%20SKUs&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Zombie%20SKUs&utm_term=&productid=9838592&gclid=CjwKCAjwitShBhA6EiwAq3RqA5vfYS0Hj433uH45nDaVP6Q06RaEzog628X_ORUETetEmvv9DWqychoCoUYQAvD_BwE)
+
+# How to buy
