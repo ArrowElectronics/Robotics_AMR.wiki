@@ -22,7 +22,7 @@ These are the hardware specifications needed to perform AMR navigation.
 * [Nvidia Jetson AGX Orin dev kit](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-Requirements#Jetson-AGX-Orin)
 ***
 ![image](https://user-images.githubusercontent.com/117731413/229495370-689304fe-5271-4790-b77a-69e677fceadf.png)
-* [ADIS16470 Inertial measurement unit]()
+* [ADIS16470 Inertial measurement unit](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-Requirements#adis16470-imu)
 ***
 ![image](https://user-images.githubusercontent.com/117731413/229495399-eea044f5-7a72-4f69-9f02-281ff3179174.png)
 * USB-ISS converter for IMU [Purchase link](https://www.robot-electronics.co.uk/usb-iss-enhanced-usb-i2c-module.html)
