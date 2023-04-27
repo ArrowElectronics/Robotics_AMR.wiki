@@ -18,7 +18,8 @@ This section provides information about how RTAB-Map works with ToF data without
 ## Step by Step Instructions 
 These steps will guide you to realize that RTAB-Map is working fine with ToF. Once the RTAB-Map is tested OK the AMR Navigation can be run as given instructions in further sections.
 
-1. Here, the first step will be to verify that ROS2 topics are coming from ToF. Please follow the guide given in section 4 to complete this if it is 
+1. Here, the first step will be to verify that ROS2 topics are coming from ToF. Please follow the guide given in 
+[section 4](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-AGX-ORIN#step-by-step-instructions) to complete this if it is 
    pending.
 2. Note that RTAB-Map is already cloned and built along with docker container. So, start a new ROS2 humble docker container in new terminal.
 
