@@ -41,4 +41,4 @@
 
 # Terms of Sale
 
-Please refer the [link](https://uat.arrow.com/en/legal/terms-and-conditions-of-sale)
+Please refer to eInfochips’ Terms and Conditions of Sale found [here](https://uat.arrow.com/en/legal/terms-and-conditions-of-sale)
