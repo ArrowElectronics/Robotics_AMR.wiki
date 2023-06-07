@@ -6,7 +6,7 @@
 
 ## 1. Download and use pre-built image. Note that this is ready to use docker.
 
-- Download the given prebuilt docker .tar (zip) file from link: [ros2-galactic-focal-release.tar](https://datastormdaq.s3.us-east-2.amazonaws.com/EIC-ADI/ros2-galactic-focal-release.tar)
+- Download the given prebuilt docker .tar (zip) file from link: [ros2-galactic-focal-release.tar](https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/ros2-galactic-focal-release.tar)
 
 ```
 	docker load --input ~/ros2-galactic-focal-release.tar
