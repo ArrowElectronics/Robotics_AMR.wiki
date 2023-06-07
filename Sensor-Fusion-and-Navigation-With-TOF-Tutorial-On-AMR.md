@@ -87,6 +87,10 @@
 
 > Note: During this experiment, we found that RTABMAP was running more stable on galactic release compared to its humble release for both RTABMAP and RTABMAP_ROS. There were some issues regarding the loop closure from RTABMAP core library. 
 
+* Refer this [video](https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/rtab_tof_galactic_ekf_odom.mp4) that shows sensor fusion usecase running in Galactic.
+
+* Refer this [video](https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/rtab_tof_humble_ekf_odom.mp4) that shows sensor fusion usecase running in Humble.
+
 # Instructions/Conventions/Errors
 
 - If anyone working with the ROS2 Galactic system is necessary, follow the instructions in [Galactic Docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Galactic-Docker-Setup) and redo all the above procedures in an equivalent way using the ROS2 Galactic Docker.
