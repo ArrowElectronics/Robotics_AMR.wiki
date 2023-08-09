@@ -5,7 +5,8 @@
 
 ![image](https://github.com/ArrowElectronics/Robotics_AMR/assets/117731413/e34b12be-26f7-40ef-803d-efa228f4997c)
 
-      b.	You will be able to see these two files after downloading.
+b.	You will be able to see these two files after downloading
+
 
       i.	Jetson_Linux_Rxx.x.x_aarch64.tbz2
 
