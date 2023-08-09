@@ -9,6 +9,7 @@
   - [Setup Requirements for Software and Hardware Components](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Software-and-Hardware-Requirements)
      - [Setup for Nvidia Jetson Orin dev kit](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Setup-of-System-Components#how-to-setup-nvidia-agx-orin)
      - [Flashing of Jetpack v5.0.2](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Setup-of-System-Components#flashing-of-jetpack-v502)
+     - [Setup AGX Orin as Emulated Orin NX and Orin Nano]
      - [ROS2 Galactic Setup on AGX Orin Native OS](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Setup-of-System-Components#ros2-galactic-setup-on-agx-orin-native-os)
   - [Setup for ROS2 Humble docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Humble-Docker-Setup)
   - [Setup for ROS2 Galactic docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Galactic-Docker-Setup)
