@@ -2,6 +2,7 @@
 2.	Download the latest Jetson Linux release package and sample file system for your Jetson developer kit from [here](https://developer.nvidia.com/embedded/jetson-linux-archive)
 
        a.	  For the any L4T Latest release this kind of page will be shown from these are supposed to be downloaded as shown in the picture.
+
 ![image](https://github.com/ArrowElectronics/Robotics_AMR/assets/117731413/e34b12be-26f7-40ef-803d-efa228f4997c)
 
       b.	You will be able to see these two files after downloading.
