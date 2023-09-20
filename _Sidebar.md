@@ -14,6 +14,8 @@
   - [Setup for ROS2 Humble docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Humble-Docker-Setup)
   - [Setup for ROS2 Galactic docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Galactic-Docker-Setup)
   - [Setup for TOF](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-Setup-ToF)
+    - [Setup for ToF using SDK manager](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_Sidebar/_edit)
+    - [Setup for ToF using ROS Binding](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_Sidebar/_edit)
   - [Setup for IMU](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-Setup-IMU)
 > [Interfacing with AGX ORIN](https://github.com/ArrowElectronics/Robotics_AMR/wiki/INTERFACING-AGX-ORIN)
   - [Interfacing TOF With AGX ORIN](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Interfacing-TOF-With-AGX-ORIN)
