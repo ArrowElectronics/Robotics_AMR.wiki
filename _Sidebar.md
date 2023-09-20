@@ -15,7 +15,7 @@
   - [Setup for ROS2 Galactic docker](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Ros2-Galactic-Docker-Setup)
   - [Setup for TOF](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-Setup-ToF)
     - [Wi-Fi Connection in ToF](https://github.com/ArrowElectronics/Robotics_AMR/wiki/Wi%E2%80%90Fi-Connection-for-ToF)
-    - [Setup for ToF using SDK manager](https://github.com/ArrowElectronics/Robotics_AMR/wiki/_Sidebar/_edit)
+    - [Setup for ToF using SDK manager](https://github.com/ArrowElectronics/Robotics_AMR/wiki/ToF%E2%80%90using%E2%80%90SDK)
     - [Setup for ToF using ROS Binding](https://github.com/ArrowElectronics/Robotics_AMR/wiki/ToF%E2%80%90using%E2%80%90ROS_Bindings)
   - [Setup for IMU](https://github.com/ArrowElectronics/Robotics_AMR/wiki/How-to-Setup-IMU)
 > [Interfacing with AGX ORIN](https://github.com/ArrowElectronics/Robotics_AMR/wiki/INTERFACING-AGX-ORIN)
